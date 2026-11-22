@@ -30,10 +30,7 @@ I'm a backend developer focused on building REST APIs and learning software engi
 
 ## 📌 Featured Projects
 
-### 🛒 CommerceApi
-REST API for an e-commerce system, built with ASP.NET Core, Entity Framework Core and PostgreSQL.
-
-### 🦷 SistemaOdontologicoApi
+### 🦷 DentalApi
 Dental clinic management API with patients, appointments and clinical records.
 
 ### ✅ TarefasApi

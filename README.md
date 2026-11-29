@@ -55,5 +55,5 @@ Task management API built with ASP.NET Core, PostgreSQL and Entity Framework Cor
 ---
 
 <p align="center">
-  <i>"First, solve the problem. Then, write the code.."</i>
+  <i>"First, solve the problem. Then, write the code."</i>
 </p>

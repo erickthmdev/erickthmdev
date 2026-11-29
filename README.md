@@ -1,4 +1,4 @@
-# Hi 👋, I'm Erick
+# Hi 👋, I'm Erick Thomas
 
 ### Backend Developer | C# & .NET
 

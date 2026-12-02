@@ -36,14 +36,21 @@ Dental clinic management API with patients, appointments and clinical records.
 ### ✅ TarefasApi
 Task management API built with ASP.NET Core, PostgreSQL and Entity Framework Core.
 
----
-
 ## 📊 GitHub Stats
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=erickthmdev&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erickthmdev&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=erickthmdev&show_icons=true&theme=tokyonight&hide_border=true"
+    height="165"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=erickthmdev&layout=compact&theme=tokyonight&hide_border=true"
+    height="165"
+    alt="Most Used Languages"
+  />
 </p>
+
 
 ---
 

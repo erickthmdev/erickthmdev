@@ -8,7 +8,7 @@ Building reliable APIs, clean architecture, and scalable backend systems.
 
 ## 🚀 About Me
 
-I'm a backend developer focused on building REST APIs and learning software engineering best practices.
+I'm a backend developer focused on designing and developing well-structured backend systems, following software engineering best practices.
 
 - 💻 Working with **C#, .NET and ASP.NET Core**
 - 🗄️ Building applications with **PostgreSQL and Entity Framework Core**
@@ -62,5 +62,5 @@ Task management API built with ASP.NET Core, PostgreSQL and Entity Framework Cor
 ---
 
 <p align="center">
-  <i>"First, solve the problem. Then, write the code.."</i>
+  <i>"First, solve the problem. Then, write the code."</i>
 </p>
